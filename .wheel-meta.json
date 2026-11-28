@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1000,
+  "structure": "umbrella",
+  "slug": "bestwebsitecreation-107",
+  "project": "web-design-services-common-mistakes-310f13073dfded4eec72a93ab9b",
+  "parent_t1_ref": "bestwebsitecreation-153",
+  "node_role": "feeder",
+  "money_target": "bestwebsitecreation.com.au",
+  "primary_kw": "web design services common mistakes",
+  "intended_url": "https://sitesau.github.io/bestwebsitecreation-107/",
+  "tier": "T2",
+  "writeback_nonce": "6f01a992ca2172fb",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/web-design-services-778e5fba843fde002b59f5cb6448c6bf28e9a97a/",
+      "anchor": "this web design services guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
